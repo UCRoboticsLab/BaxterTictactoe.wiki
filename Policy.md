@@ -19,6 +19,13 @@ Welcome to the policy page of this project. Good project policy improves integri
 
 ## Setup
 
+### Development Environment
+Contributor are free to use their favorite editor and IDE, but we recommend Eclipse CDT for C++ part of the project and PyCharm for the Python code. There is no preference for the version of the software and it's up to the contributor to set up their IDE of choice. 
+
+IDE related files would be removed from the repository and kept in local workspace. 
+
+>_Add link to guide line for IDE setup_
+
 ## Repository 
 
 ## Comments
