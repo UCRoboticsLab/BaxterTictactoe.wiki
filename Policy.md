@@ -24,7 +24,12 @@ Contributor are free to use their favorite editor and IDE, but we recommend Ecli
 
 IDE related files would be removed from the repository and kept in local workspace. 
 
->_Add link to guide line for IDE setup_
+>_Add link to guideline page for IDE setup_
+
+### Workspace
+This project stores all ROS packages needed in a single repository. There is no need to pull in all packages from separate locations. 
+
+>_Add link to guideline page for building Catkin workspace_
 
 ## Repository 
 
