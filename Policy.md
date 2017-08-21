@@ -4,17 +4,17 @@
 
 Welcome to the policy page of this project. Good project policy improves integrity, robustness and maintainability of a project. That's why any one contribute to this project should read this page before starting off. 
 
- [Setup](#setup)
+[Setup](#setup)
 
-[Repository](#Repository)
+[Repository](#repository)
 
-[Comments](#Comments)
+[Comments](#comments)
 
-[Documentation](#Documentation)
+[Documentation](#documentation)
 
-[Test](#Test)
+[Test](#test)
 
-[Debug](#Debug)
+[Debug](#debug)
 
 
 ## Setup
