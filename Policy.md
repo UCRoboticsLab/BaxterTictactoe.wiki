@@ -32,10 +32,7 @@ This project stores all ROS packages needed in a single repository. There is no 
 >_Add link to guideline page for building Catkin workspace_
 
 ## Repository 
-
-## Comments
-
-## Documentation
+This project stores its source code and documents in GIT repository. Contributors are expected to follow **Featured Branch Workflow** while working with this repository. The following gives a brief guide line of this workflow, you may find more in details at [here](https://www.atlassian.com/git/tutorials/comparing-workflows#feature-branch-workflow)
 
 ## Test
 
