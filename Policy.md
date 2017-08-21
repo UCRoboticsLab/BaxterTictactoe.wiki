@@ -64,9 +64,15 @@ The following gives a brief guide line of this workflow, you may find more in de
 
 
 ## Test
-Currently this project doesn't require any unit testing or integrate testing. However, test are strongly recommended for the future work. ROS has native support for 'gtest' through its 'roslaunch' tool package 'rostest'. 
+Currently this project doesn't require any unit testing or integrate testing. However, tests are strongly recommended for the future work. ROS has native support for 'gtest' through its 'roslaunch' tool package 'rostest'. 
+
+Here is a short explain for the ROS [testing](http://wiki.ros.org/UnitTesting).
 
 Check the links for ['writing a unit test for rostest'](http://wiki.ros.org/rostest/Writing) and ['gtest' macros](http://wiki.ros.org/gtest). 
 
-
 ## Debug
+Currently this project doesn't require debugging information to be printed. However, we recommend to use 'rosconsole' package to print the debug information. We also recommend to use configuration file to set the appropriate verbosity levels. 
+
+The guidelines for 'rosconsole' logging facility can be find [here](http://wiki.ros.org/roscpp/Overview/Logging). 
+
+
