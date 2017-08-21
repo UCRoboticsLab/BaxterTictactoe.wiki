@@ -53,8 +53,15 @@ The following gives a brief guide line of this workflow, you may find more in de
 >    9. The owner of the 'master' should mark the associated issue closed.  
  
 ### Catch up with updates on 'master'
-   1. If you feel necessary, 'Rebase' your branch to a commit on 'master' later than the original base to bring in update in the 'master'. Never 'rebase' to a commit earlier than the origin of the branch. 
+>    1. If you feel necessary, 'Rebase' your branch to a commit on 'master' later than the original base to bring in update in the 'master'. Never 'rebase' to a commit earlier than the origin of the branch. 
    
+### Release 
+>    1. A 'tag' should be made on the 'master' branch for each release by owner of 'master'. Usually a tag is associated with a milestone in the project. 
+
+### Merge from another branch
+>    1. Developer should not merge from another feature branch other than 'master'
+>    2. Developer are not recommended to merge from 'master' as this would complicate branch history. 
+
 
 ## Test
 
