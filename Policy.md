@@ -64,5 +64,9 @@ The following gives a brief guide line of this workflow, you may find more in de
 
 
 ## Test
+Currently this project doesn't require any unit testing or integrate testing. However, test are strongly recommended for the future work. ROS has native support for 'gtest' through its 'roslaunch' tool package 'rostest'. 
+
+Check the links for ['writing a unit test for rostest'](http://wiki.ros.org/rostest/Writing) and ['gtest' macros](http://wiki.ros.org/gtest). 
+
 
 ## Debug
