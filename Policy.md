@@ -42,15 +42,15 @@ This project stores its source code and documents in GIT repository. Contributor
 
 The following gives a brief guide line of this workflow, you may find more in details at [here](https://www.atlassian.com/git/tutorials/comparing-workflows#feature-branch-workflow)
 ### The typical work-flow
-   1. Clone the repository to your local hard drive
-   2. Create a new feature branch or checkout a existing feature branch in your local working space. 
-   3. Update the issue note to indicate the name of the associated branch. 
-   4. Make your change and push what ever you like to the remote branch. 
-   5. Test your change on the branch. 
-   6. If you are happy with it, 'rebase' to the HEAD of 'master' and then send a pull request to the owner of 'master'. Solve the conflicts if any and push back to remote branch before you send out the request. 
-   7. The owner of 'master' should review the pull request and perform a fast-forward-merge to the 'master' from your branch. In case of conflict, the responsibility comes back to you to go back to step 6.
-   8. You should leave your branch unchanged after being merging back to 'master' until are requested to delete the branch. 
-   9. The owner of the 'master' should mark the associated issue closed.  
+>    1. Clone the repository to your local hard drive
+>    2. Create a new feature branch or checkout a existing feature branch in your local working space. 
+>    3. Update the issue note to indicate the name of the associated branch. 
+>    4. Make your change and push what ever you like to the remote branch. 
+>    5. Test your change on the branch. 
+>    6. If you are happy with it, 'rebase' to the HEAD of 'master' and then send a pull request to the owner of 'master'. Solve the conflicts if any and push back to remote branch before you send out the request. 
+>    7. The owner of 'master' should review the pull request and perform a fast-forward-merge to the 'master' from your branch. In case of conflict, the responsibility comes back to you to go back to step 6.
+>    8. You should leave your branch unchanged after being merging back to 'master' until are requested to delete the branch. 
+>    9. The owner of the 'master' should mark the associated issue closed.  
  
 ### Catch up with updates on 'master'
    1. If you feel necessary, 'Rebase' your branch to a commit on 'master' later than the original base to bring in update in the 'master'. Never 'rebase' to a commit earlier than the origin of the branch. 
