@@ -13,7 +13,7 @@ The class diagram of the Baxter controller is illustrated in the digram below.
 
 ![Diagram](https://github.com/UCRoboticsLab/BaxterTictactoe/blob/master/docs/ClassDiagram.png)
 
-<a href="http://jgraph.github.io/drawio-github/edit-diagram.html?repo=UCRoboticsLab/BaxterTictactoe&path=docs/ClassDiagram.xml&action=open" target="_blank">Edit</a>
+<a href="http://jgraph.github.io/drawio-github/edit-diagram.html?user=shrine79&pass=gunnm1212&action=open&repo=UCRoboticsLab/BaxterTictactoe&path=docs/ClassDiagram.xml" target="_blank">Edit</a>
 
 ## External links
 This project was developed based on an open source project from Yale University. The original project works with their settings. The original repo can be found at
