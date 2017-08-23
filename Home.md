@@ -11,9 +11,11 @@ TODO: Insert existing diagrams from Draw.io. Access permission pending.
 
 The class diagram of the Baxter controller is illustrated in the digram below.
 
-![Diagram](https://github.com/UCRoboticsLab/BaxterTictactoe/blob/master/docs/ClassDiagram.png)
+![Class Diagram](https://github.com/UCRoboticsLab/BaxterTictactoe/blob/master/docs/ClassDiagram.png)
 
 Click here to [Edit](https://www.draw.io/?mode=github#HUCRoboticsLab%2FBaxterTictactoe%2Fmaster%2Fdocs%2FClassDiagram.xml). Don't forget to save and export to .png file.
+
+![Node Diagram](https://github.com/UCRoboticsLab/BaxterTictactoe/blob/master/docs/ClassDiagram.png)
 
 ## External links
 This project was developed based on an open source project from Yale University. The original project works with their settings. The original repo can be found at
