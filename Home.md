@@ -10,8 +10,8 @@ This project is implemented as a set of ROS packages, which creates a group of R
 TODO: Insert existing diagrams from Draw.io. Access permission pending. 
 
 The class diagram of the Baxter controller is illustrated in the digram below.
-![Diagram](https://github.com/UCRoboticsLab/BaxterTictactoe/tree/master/docs/ClassDiagram.png)
-![class diagram](https://github.com/UCRoboticsLab/BaxterTictactoe/tree/master/docs/ClassDiagram.png)
+![Diagram](https://github.com/UCRoboticsLab/BaxterTictactoe/docs/ClassDiagram.png)
+![class diagram](https://github.com/UCRoboticsLab/BaxterTictactoe/docs/ClassDiagram.png)
 
 ## External links
 This project was developed based on an open source project from Yale University. The original project works with their settings. The original repo can be found at
