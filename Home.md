@@ -21,6 +21,9 @@ The node diagram shows the collaboration among nodes in this game.
 
 Click here to [Edit](https://www.draw.io/?mode=github#HUCRoboticsLab%2FBaxterTictactoe%2Fmaster%2Fdocs%2FNodeDiagram.xml). Don't forget to save and export to .png file.
 
+## Design documents
+Find technique report/guideline [here](BaxterTictactoe/docs/FinalReportInProgress.doc)
+
 ## External links
 This project was developed based on an open source project from Yale University. The original project works with their settings. The original repo can be found at
 
